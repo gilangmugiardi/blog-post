@@ -1,0 +1,11 @@
+services:
+  mysqldb:
+    image: mysql:9.7.1
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: C4HG78wux12nFS
+      MYSQL_DATABASE: blog_post
+      MYSQL_USER: mysqluser
+      MYSQL_PASSWORD: e4Y7YNmW9xUOp9
+    ports:
+      - "3306:3306"
